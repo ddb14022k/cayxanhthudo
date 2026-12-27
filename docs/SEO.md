@@ -13,8 +13,8 @@ Hai việc khác nhau:
 
 ## 2. Tên miền và URL
 
-- Địa chỉ chuẩn: `https://vuoncaythudo.vn` (dùng HTTPS; `http` và `www` chuyển hướng về đây, cài ở Vercel → Settings → Domains).
-- URL có dấu `/` cuối: `https://vuoncaythudo.vn/san-pham/cay-vu-sua/`.
+- Địa chỉ chuẩn: `https://www.vuoncaythudo.vn` (HTTPS). Tên miền gốc `vuoncaythudo.vn` chuyển 308 về `www`, cài ở Vercel → Settings → Domains. Đổi địa chỉ chuẩn thì sửa `site.url` trong `src/config/site.ts`.
+- URL có dấu `/` cuối: `https://www.vuoncaythudo.vn/san-pham/cay-vu-sua/`.
 - Khai báo ở `site.url` (`src/config/site.ts`). Canonical, sitemap, robots, Open Graph đều lấy từ đây, nên link `*.vercel.app` không bị tính là trang riêng.
 
 ## 3. Bản đồ từ khoá → trang
@@ -65,3 +65,4 @@ Ghi đè riêng một sản phẩm: thêm vào `productSeo` trong `src/config/se
 
 - 2026-12-27: tạo thiết kế; làm mục 2–5.
 - 2026-12-27: trang chưa dựng chuyển hướng về trang chủ.
+- 2026-12-27: địa chỉ chuẩn chuyển sang `www.vuoncaythudo.vn` (khớp mặc định Vercel); tên miền gốc chuyển 308 về `www`.

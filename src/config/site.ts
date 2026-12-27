@@ -1,6 +1,6 @@
 // Thông tin liên hệ: CHỈ sửa ở đây.
 export const site = {
-  url: "https://vuoncaythudo.vn",
+  url: "https://www.vuoncaythudo.vn",
   name: "Vườn Cây Thủ Đô",
   title: "Vườn Cây Thủ Đô - Chuyên mua bán cây xanh, cây cảnh",
   slogan: "Vườn Cây Thủ Đô – Chuyên mua bán cây xanh, cây cảnh",
