@@ -7,7 +7,11 @@ import "@fontsource/roboto/400.css";
 import "@fontsource/roboto/700.css";
 import "./globals.css";
 
-export const metadata: Metadata = { title: site.title };
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: site.title,
+  verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION },
+};
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, maximumScale: 1 };
 

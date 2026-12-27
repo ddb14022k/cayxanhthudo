@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/:slug((?!san-pham(?:/|$))[^/.]+)/", "destination": "/", "permanent": false },
+    { "source": "/san-pham/cay-thien-tue/", "destination": "/", "permanent": false }
+  ]
+}

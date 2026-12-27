@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
 import { PhoneIcon } from "lucide-react";
-import products from "../../../../content/products.json";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { ProductGallery } from "@/components/product/product-gallery";
 import { RelatedSlider } from "@/components/product/related-slider";
 import { ShortDescription } from "@/components/product/short-description";
 import { ShareRow } from "@/components/share-row";
 import { Sidebar } from "@/components/sidebar/sidebar";
+import { BreadcrumbJsonLd } from "@/components/json-ld";
 import { images } from "@/config/images";
+import { seoForProduct } from "@/config/seo";
 import { site } from "@/config/site";
-import { plantImages } from "@/lib/plant-images";
+import { products } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
+import { plantCover, plantImages } from "@/lib/plant-images";
 import { orderedCategories, relatedProducts } from "@/lib/data";
 
 export const dynamicParams = false;
@@ -20,7 +23,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/san-pham/[slug]">): Promise<Metadata> {
   const { slug } = await params;
-  return { title: products.find((p) => p.slug === slug)?.name };
+  const product = products.find((p) => p.slug === slug)!;
+  return pageMetadata(seoForProduct(slug, product.name), `/san-pham/${slug}/`, plantCover(slug));
 }
 
 export default async function Page({ params }: PageProps<"/san-pham/[slug]">) {
@@ -33,10 +37,18 @@ export default async function Page({ params }: PageProps<"/san-pham/[slug]">) {
   const gallery = photos.length ? photos : Array<string>(Math.max(1, product.imageCount)).fill(images.photo);
   // Ảnh trong bài mô tả lần lượt lấy từ thư mục ảnh của cây
   let used = 0;
-  const description = product.description.replaceAll(images.photo, () => gallery[used++ % gallery.length]);
+  const description = product.description.replaceAll(images.photo, () => gallery[used++ % gallery.length])
+    .replaceAll("<img ", '<img loading="lazy" ');
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Sản phẩm", path: "/san-pham/" },
+          ...(category ? [{ name: category.name, path: `/danh-muc/${category.slug}/` }] : []),
+          { name: product.name, path: `/san-pham/${slug}/` },
+        ]}
+      />
       <Breadcrumbs
         className="mb-0 min-h-[59px]"
         items={[

@@ -1,8 +1,4 @@
-import categories from "../../content/categories.json";
-import home from "../../content/home.json";
-import posts from "../../content/posts.json";
-import products from "../../content/products.json";
-
+import { categories, home, posts, products } from "./content";
 import { PER_PAGE } from "./paging";
 import { plantCover } from "./plant-images";
 

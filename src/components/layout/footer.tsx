@@ -55,12 +55,14 @@ export function Footer() {
         </div>
         <LinkColumn heading="Về chúng tôi" items={footerAbout} />
         <LinkColumn heading="Chính sách hỗ trợ" items={footerPolicy} />
+        {/* Tạm ẩn: chưa có fanpage riêng. Bỏ comment khi đã điền site.facebook.
         <div className="px-[15px] pt-[25px] pb-[22.5px]">
           <div className={title}>Fanpage Facebook</div>
           <a href={site.facebook} target="_blank" rel="noopener">
             <img src={images.photo} alt="Fanpage Facebook" className="h-[176px] w-[300px] object-cover" />
           </a>
         </div>
+        */}
       </div>
       <div className="bg-black p-2.5 text-xs leading-[19.2px] text-white">{site.copyright}</div>
     </footer>

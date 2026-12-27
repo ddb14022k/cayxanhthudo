@@ -16,6 +16,7 @@ Stack: Next.js (xuất tĩnh) + React + shadcn/ui + Tailwind. Chi tiết: `docs/
 6. Chữ (nội dung, tên, liên hệ) clone y hệt web gốc. Thông tin liên hệ chỉ khai báo ở `src/config/site.ts` để sửa sau.
 7. Đo được gì mới thì **cập nhật ngay vào `docs/design/`** trước khi code, và xóa mục đó khỏi "Chưa đo".
 8. Xong việc thì cập nhật `docs/PROGRESS.md`.
+9. Ngoại lệ của luật 3 và 6: web dùng tên, liên hệ riêng (Vườn Cây Thủ Đô). Đọc nội dung qua `src/lib/content.ts`; trang mới phải có metadata, canonical và vào sitemap (`docs/SEO.md`).
 
 ## Ảnh và icon thay thế
 
@@ -34,6 +35,7 @@ Stack: Next.js (xuất tĩnh) + React + shadcn/ui + Tailwind. Chi tiết: `docs/
 
 | Nội dung | Vị trí |
 |---|---|
+| SEO: từ khoá, metadata, thay thương hiệu (đọc trước khi thêm trang) | `docs/SEO.md` |
 | Quy trình làm việc và xử lý sai lệch | `docs/WORKFLOW.md` |
 | Tech stack, quyết định, câu hỏi còn mở | `docs/DECISIONS.md` |
 | Tiến độ từng trang | `docs/PROGRESS.md` |

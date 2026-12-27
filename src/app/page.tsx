@@ -1,14 +1,18 @@
 import Link from "next/link";
 import { ChevronRightIcon } from "lucide-react";
-import home from "../../content/home.json";
-import products from "../../content/products.json";
 import { Banner, PartnerSlider, ProductSlider, ProjectSlider, ReviewSlider } from "@/components/home/sliders";
 import { SectionTitle } from "@/components/section-title";
 import { buttonVariants } from "@/components/ui/button";
+import { StoreJsonLd } from "@/components/json-ld";
+import { homeSeo } from "@/config/seo";
 import { images } from "@/config/images";
 import { site } from "@/config/site";
+import { home, products } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { plantCover } from "@/lib/plant-images";
 import { cn } from "@/lib/utils";
+
+export const metadata = pageMetadata(homeSeo, "/");
 
 const nameOf = new Map(products.map((p) => [p.slug, p.name]));
 // Ảnh ô danh mục: cây đầu tiên có ảnh trong danh mục mà ô trước chưa dùng
@@ -27,6 +31,7 @@ const greenButton = cn(
 export default function Home() {
   return (
     <>
+      <StoreJsonLd />
       <Banner count={3} />
 
       <section className="bg-gray-bg pt-[30px] pb-[15px]">
@@ -35,7 +40,7 @@ export default function Home() {
           {home.categories.map((c) => (
             <li key={c.slug} className="px-[9.8px] pb-[19.6px]">
               <Link href={`/danh-muc/${c.slug}/`} className="relative block aspect-square overflow-hidden text-center">
-                <img src={categoryCover.get(c.slug)} alt={c.name} className="size-full object-cover" />
+                <img src={categoryCover.get(c.slug)} alt={c.name} loading="lazy" className="size-full object-cover" />
                 <span className="absolute inset-0 bg-linear-to-t from-[rgb(50,50,50)] to-[rgba(50,50,50,0)] to-33%" />
                 <span className="absolute inset-x-0 bottom-0 px-5 pt-[9.5px] pb-[19px] text-white">
                   <span className="block text-sm leading-[18.2px] font-bold tracking-[0.7px] uppercase">{c.name}</span>
@@ -114,7 +119,7 @@ export default function Home() {
         <PartnerSlider count={home.partners.count} />
       </section>
 
-      <h1 className="mb-[11.2px] text-center text-xl leading-[29.1px] font-bold text-[rgb(0,128,0)]">{site.slogan}</h1>
+      <h1 className="mb-[11.2px] text-center text-xl leading-[29.1px] font-bold text-[rgb(0,128,0)]">{site.name} – Mua bán cây xanh, cây công trình, cây bóng mát</h1>
     </>
   );
 }

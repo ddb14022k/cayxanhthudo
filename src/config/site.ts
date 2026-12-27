@@ -1,5 +1,6 @@
 // Thông tin liên hệ: CHỈ sửa ở đây.
 export const site = {
+  url: "https://vuoncaythudo.vn",
   name: "Vườn Cây Thủ Đô",
   title: "Vườn Cây Thủ Đô - Chuyên mua bán cây xanh, cây cảnh",
   slogan: "Vườn Cây Thủ Đô – Chuyên mua bán cây xanh, cây cảnh",
@@ -7,7 +8,8 @@ export const site = {
   phoneHref: "tel:0976391019",
   zaloHref: "https://zalo.me/0976391019",
   email: "binhbg14@gmail.com",
-  facebook: "https://www.facebook.com/cayxanhvn.vn/",
+  // Tạm ẩn (link cũ là fanpage của web gốc). Điền fanpage riêng rồi mở lại khối ở footer.
+  // facebook: "",
   addresses: [
     "Địa chỉ Vườn Cây: Chân Cầu Mai Lĩnh, Biên Giang, Chương Mỹ, Hà Nội",
   ],

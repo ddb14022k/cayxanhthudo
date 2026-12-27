@@ -10,7 +10,7 @@ export function ProductGridCard({ slug, name, image }: ProductItem) {
         href={`/san-pham/${slug}/`}
         className="block h-full bg-white p-2.5 text-center shadow-[0_1px_3px_-2px_rgba(0,0,0,0.12),0_1px_2px_rgba(0,0,0,0.24)]"
       >
-        <img src={image} alt={name} className="aspect-square w-full object-cover" />
+        <img loading="lazy" src={image} alt={name} className="aspect-square w-full object-cover" />
         <div className="pt-2.5 text-[13.6px] leading-[17.68px]">
           <p className="min-h-[44.7px] py-[1.36px]">{name}</p>
           <p className="text-[17px] leading-[27.2px] font-bold text-price">Liên Hệ {site.phone}</p>

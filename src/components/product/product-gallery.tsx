@@ -84,7 +84,7 @@ export function ProductGallery({ name, photos }: { name: string; photos: string[
           {photos.map((src, i) => (
             <CarouselItem key={i} className="pl-0">
               <button type="button" className="block w-full" onClick={() => setLightbox(i)}>
-                <img src={src} alt={name} className="aspect-square w-full object-cover" />
+                <img src={src} alt={name} fetchPriority={i ? "auto" : "high"} loading={i ? "lazy" : "eager"} className="aspect-square w-full object-cover" />
               </button>
             </CarouselItem>
           ))}

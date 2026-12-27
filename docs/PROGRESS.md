@@ -34,3 +34,5 @@ Ký hiệu: ✅ xong · 🟡 một phần (còn mục "Chưa đo") · ⬜ chưa 
 - 2026-12-26: thêm ảnh thật cho 104 cây (416 ảnh, 4 ảnh/cây) ở `public/images/cay/<slug>/`, tải bằng `npm run fetch-images`. Banner, bài viết, dự án, đối tác vẫn dùng ảnh thay thế.
 - 2026-12-26: logo mới VUONCAYTHUDO.VN ở header, footer, favicon. Chữ trong nội dung web vẫn là "Vườn Cây Hà Nội".
 - 2026-12-26: đổi tên thương hiệu thành Vườn Cây Thủ Đô; số liên hệ 0976391019 (Liên Hệ + số ở thẻ/sidebar/chi tiết, footer, nút nổi); email binhbg14@gmail.com; footer chỉ còn 1 địa chỉ. Nút nổi: tree_logo.png + icon điện thoại (Gọi) và chữ Zalo (Nhắn Zalo). Chữ trong content/ (bài viết, mô tả) vẫn là "Vườn Cây Hà Nội".
+- 2026-12-27: làm SEO theo `docs/SEO.md` (title, description, canonical, sitemap, robots, JSON-LD, thay thương hiệu trong nội dung). Đổi chữ h1 trang chủ. Việc còn lại ở mục 6 của file đó.
+- 2026-12-27: trang chưa làm chuyển hướng tạm về trang chủ (vercel.json); dựng trang mới phải loại khỏi quy tắc.
