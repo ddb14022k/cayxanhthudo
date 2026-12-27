@@ -1,0 +1,188 @@
+{
+ "categories": [
+  {
+   "slug": "cay-xanh-cong-trinh",
+   "name": "Cây Xanh Công Trình",
+   "count": 52
+  },
+  {
+   "slug": "cay-xanh-ngoai-that",
+   "name": "Cây Xanh Ngoại Thất",
+   "count": 87
+  },
+  {
+   "slug": "cay-xanh-noi-that",
+   "name": "Cây Xanh Nội Thất",
+   "count": 14
+  },
+  {
+   "slug": "cay-xanh-quy-hiem",
+   "name": "Cây Xanh Quý Hiếm",
+   "count": 9
+  },
+  {
+   "slug": "cay-an-qua",
+   "name": "Cây Ăn Quả",
+   "count": 28
+  },
+  {
+   "slug": "cay-bong-mat",
+   "name": "Cây Bóng Mát",
+   "count": 20
+  },
+  {
+   "slug": "cay-phong-thuy",
+   "name": "Cây Phong Thủy",
+   "count": 11
+  }
+ ],
+ "sliders": [
+  {
+   "title": "Cây xanh công trình",
+   "more": "cay-xanh-cong-trinh",
+   "products": [
+    "cay-sala",
+    "cay-bang-dai-loan",
+    "cay-long-nao",
+    "cay-giang-huong",
+    "cay-tai-chua",
+    "cay-chuong-vang"
+   ]
+  },
+  {
+   "title": "Cây xanh ngoại thất",
+   "more": "cay-xanh-ngoai-that",
+   "products": [
+    "cay-bang-dai-loan",
+    "cay-giang-huong",
+    "cay-sala",
+    "cay-long-nao",
+    "cay-lan-tieu",
+    "cay-van-tue"
+   ]
+  },
+  {
+   "title": "Cây xanh nội thất",
+   "more": "cay-xanh-noi-that",
+   "products": [
+    "cay-mai-tu-quy",
+    "cay-ngoc-but",
+    "cay-dao-rung",
+    "cay-hoa-le",
+    "cay-hoa-mai-vang",
+    "cay-tra-bach"
+   ]
+  },
+  {
+   "title": "Cây xanh quý hiếm",
+   "more": "cay-xanh-quy-hiem",
+   "products": [
+    "cay-nho-than-go",
+    "cay-sen-dat",
+    "cay-vu-sua-hoang-kim",
+    "cay-hoa-moc-lan",
+    "cay-dau-da-dat",
+    "cay-hong-co-sapa"
+   ]
+  }
+ ],
+ "intro": {
+  "title": "Giới Thiệu Công Ty Vườn Cây Hà Nội",
+  "html": [
+   "<span style=\"color:#ff0000\"><b>Công Ty Vườn Cây Hà Nội</b></span> – Đơn vị vườn ươm chuyên trong lĩnh vực trồng <strong>Cây Xanh Công Trình,</strong> <strong>Cây Xanh Ngoại Thất</strong><strong>, Cây Cảnh, Cây Bóng Mát, Cây Xanh Nội Thất, Cây Ăn Quả, Cây Phong Thủy, Cây Xanh Cảnh…</strong> Chuyên cung cấp cây trồng tại nhà máy xí nghiệp, biệt thự, dự án, sân vườn, đô thị, đường phố, công viên… Với đội ngũ công nhân chăm sóc cây xanh lành nghề nhiều năm kinh nghiệm cùng trang thiết bị phục vụ công việc đầy đủ và vườn ươm cây xanh rộng lớn. Với một số loại cây xanh được <b>Vườn Cây Hà Nội</b> sở hữu nhiều: <strong>Cây Lộc Vừng, Cây Mít, Cây Vú Sữa, Cây Dâu Da Đất, Cây Chay, Cây Bàng Đài Loan, Cây Bơ…</strong> Chúng tôi tự tin và cam kết có thể hoàn thành tốt mọi dự án mà khách hàng yêu cầu.",
+   "Được thành lập và đi vào hoạt động từ 2005, <strong>Vườn Cây Hà Nội</strong> là đơn vị cung cấp cây xanh, cây cảnh lớn tại Miện Bắc và cả nước với thế mạnh chủ lực là mang đến một không gian xanh cũng như là những giống cây cổ thụ đại thụ làm ăn quả, bóng mát, công việc đòi hỏi sự tận tâm, yêu thích cây xanh và tính tỉ mỉ cao."
+  ]
+ },
+ "commit": {
+  "title": "Cam kết từ Vườn Cây Hà Nội",
+  "sub": "Công Ty Vườn Cây Hà Nội – Chuyên mua bán cây xanh",
+  "items": [
+   {
+    "title": "Giao hàng trên toàn quốc",
+    "text": "Tất cả giá trị của đơn hàng."
+   },
+   {
+    "title": "Đổi trả miễn phí",
+    "text": "Trong vòng 7 ngày"
+   },
+   {
+    "title": "Hotline: 0968 702 490",
+    "text": "Hỗ trợ 24/7"
+   },
+   {
+    "title": "Thanh toán",
+    "text": "Bảo mật thanh toán"
+   }
+  ]
+ },
+ "projects": {
+  "title": "Các dự án",
+  "items": [
+   {
+    "slug": "ban-ve-thiet-ke-san-vuon-cua-cty-vuon-cay-ha-noi",
+    "title": "Bản Vẽ Thiết Kế Sân Vườn Của CTY Vườn Cây Hà Nội"
+   },
+   {
+    "slug": "trong-cay-xanh-tai-biet-thu-khu-do-thi-spendora-ha-noi",
+    "title": "Trồng Cây Xanh Tại Biệt Thự Khu Đô Thị Spendora Hà Nội"
+   },
+   {
+    "slug": "trong-cay-tai-truong-hoc-vien-chinh-tri-hcm-dai-tai-tu-thai-nguyen",
+    "title": "Trồng Cây Tại Trường Học Viện Chính Trị HCM Đại Tại Từ Thái Nguyên"
+   },
+   {
+    "slug": "trong-hoa-anh-dao-nhat-ban-tai-truong-dai-hoc-y-khoa-tokyo",
+    "title": "Trồng Hoa Anh Đào Nhật Bản Tại Trường Đại Học Y Khoa Tokyo"
+   },
+   {
+    "slug": "du-an-trong-cay-xanh-tai-biet-thu-vincom-thanh-hoa",
+    "title": "Dự Án Trồng Cây Xanh Tại Biệt Thự Vincom Thanh Hoá"
+   },
+   {
+    "slug": "du-an-trong-cay-xanh-cong-trinh-tai-biet-thu-tp-bac-ninh",
+    "title": "Dự Án Trồng Cây Xanh Công Trình Tại Biệt Thự TP Bắc Ninh"
+   }
+  ]
+ },
+ "reviews": {
+  "title": "Cảm nhận khách hàng",
+  "items": [
+   {
+    "text": "Tôi biết đến Vườn Cây Hà Nội trong một lần được bạn giới thiệu mua cây xanh phong thủy tại đây. Phải nói sản phẩm đẹp, đa dang mẫu mã cho tôi lựa chọn.",
+    "name": "Việt Hải",
+    "place": "TP. Hòa Bình"
+   },
+   {
+    "text": "Do không gian sống của gia đình đang thiếu hụt những cây xanh nên tôi tìm mua những cây xanh nội thất để trang trí lại cho căn nhà và phòng làm việc. Biết đến Vườn Cây Hà Nội trong một lần dạo quanh trên google. Phải nói sản phẩm tốt vụ CSKH nhanh thân thiện.",
+    "name": "Mr. Thắng",
+    "place": ""
+   },
+   {
+    "text": "Vườn Cây Hà Nội là sự lựa chọn hàng đầu trong việc thiết kế cảnh quan sân vườn. Với những nhân viên chăm sóc cây xanh tại Vườn Cây Hà Nội chuyên nghiệp và nhiệt tình. Chất lượng cây xanh ở đây rất tốt. Tôi đã mua những giống cây và những cây xanh công trình, và tìm thấy ngay giải pháp mình đang khó khăn.",
+    "name": "Xuân Trường",
+    "place": "Hoài Đức - Hà Nội",
+    "trailingBlank": true
+   },
+   {
+    "text": "Mình mới mua vài cây xanh, cây cảnh cho căn nhà của mình. Lúc đầu mình rất phân vân vì không biết chọn đơn vị nào nhưng bà chị ở cơ quan giới thiệu Vườn Cây Hà Nội cho mình. Mình rất thích khoản nhiệt tình của nhân viên đã hướng dẫn và tư vấn lựa chọn giống cây kĩ lưỡng cho mình. Bây giờ gia đình đã có 1 phòng khách xanh tươi mát rất đẹp và ưng ý.",
+    "name": "Trần Trang",
+    "place": "Hoài Đức - Hà Nội"
+   },
+   {
+    "text": "Có mấy thằng bạn giới thiệu mình với Vườn Cây Hà Nội. Mình cũng cẩn thận qua qua vườn ươm xem các cây xanh. Xem xong mình mua liền vài cây Sala. Giờ đã được đặt tại các ngôi chùa mà mình đã công đức. Nhìn những cây Sala khỏe mạnh tươi tốt mình rất thích, cảm ơn Vườn Cây Hà Nội.",
+    "name": "Lê Quân",
+    "place": "Hồ Tây - Hà Nội"
+   },
+   {
+    "text": "Cảm ơn Vườn Cây Hà Nội đã giúp tôi sử lý những vẫn để về không khí, cung như sự bí bách của khu nhà tôi đang sống. Thích nhất là những giống cây xanh ngoại thất được chuyên gia về cây xanh hướng dẫn tận tình nhằm mang đến cho cây tươi tốt khỏe mạnh. Cảm ơn Vườn Cây Hà Nội.",
+    "name": "Văn Quyết",
+    "place": "Cao Trung - Hà Nội"
+   }
+  ]
+ },
+ "partners": {
+  "title": "Đối tác – Khách hàng",
+  "sub": "Công Ty Vườn Cây Hà Nội – Chuyên mua bán cây xanh",
+  "count": 9
+ }
+}
